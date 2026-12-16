@@ -7,5 +7,4 @@ const vetorAdiciona = [6, 7, 8, 9, 10]
 
 vetorPilha.push(...vetorAdiciona);
 console.log(vetorPilha);
-
-
+console.log(vetorAdiciona);
